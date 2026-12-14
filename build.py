@@ -21,8 +21,13 @@ import html
 import json
 import pathlib
 import hashlib
+from datetime import datetime
+from email.utils import format_datetime
+from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent
+SITE = "https://design.znio.io"
+PACIFIC = ZoneInfo("America/Los_Angeles")
 
 # (canonical key, zh label, en label)
 CATS = [
@@ -166,6 +171,8 @@ def page(title_zh, title_en, desc_zh, desc_en, body, depth=0, active="home", scr
 <meta name="description" content="{esc(desc_zh)}">
 <meta name="dp-desc-zh" content="{esc(desc_zh)}">
 <meta name="dp-desc-en" content="{esc(desc_en)}">
+<link rel="alternate" type="application/rss+xml" title="设计拾集 RSS" href="{prefix}feed.xml">
+<link rel="alternate" type="application/feed+json" title="Design Picks JSON Feed" href="{prefix}feed.json">
 <link rel="stylesheet" href="{css}">
 </head>
 <body>
@@ -175,7 +182,7 @@ def page(title_zh, title_en, desc_zh, desc_en, body, depth=0, active="home", scr
   <footer>
     <p>{t2r("设计拾集 · 每天从 Dribbble 精选。图片与作品归原作者所有，本站只做收录与点评，点击卡片前往原作品页。",
             "Design Picks · daily selections from Dribbble. Images belong to their creators; this site only curates with notes — click a card to visit the original.")}</p>
-    <p><a href="https://dribbble.com/shots/popular">Dribbble</a></p>
+    <p><a href="https://dribbble.com/shots/popular">Dribbble</a> · <a href="{prefix}feed.xml">RSS</a> · <a href="{prefix}feed.json">JSON Feed</a> · <a href="{prefix}llms.txt">llms.txt</a> · <a href="{prefix}sitemap.xml">Sitemap</a></p>
   </footer>
 </div>{script}
 </body>
@@ -195,6 +202,151 @@ def meta_line(n_ed, n_works, d1, d2):
 
 def grid(works, img_prefix=""):
     return '<div class="grid">\n' + "\n".join(work_card(w, i + 1, img_prefix) for i, w in enumerate(works)) + "\n</div>"
+
+
+def edition_dt(date):
+    """Edition publish moment: the daily run lands ~20:45 Pacific."""
+    return datetime.strptime(date, "%Y-%m-%d").replace(
+        hour=20, minute=45, tzinfo=PACIFIC)
+
+
+def work_img_url(w):
+    img = w.get("image")
+    if not img:
+        return None
+    if img.startswith(("http://", "https://")):
+        return img
+    return f"{SITE}/{img.lstrip('/')}"
+
+
+def edition_content_html(e):
+    """Feed-reader friendly HTML for one edition (zh comment + en comment)."""
+    parts = []
+    for w in e["works"]:
+        img = work_img_url(w)
+        img_tag = f'<p><img src="{esc(img)}" alt="{esc(w["title"])}"></p>' if img else ""
+        parts.append(
+            f'<h3><a href="{esc(w["url"])}">{esc(w["title"])}</a></h3>'
+            f'<p>by {esc(w["author"])}</p>{img_tag}'
+            f'<p>{esc(w.get("comment") or "")}</p>'
+            f'<p>{esc(w.get("comment_en") or "")}</p>')
+    return "\n".join(parts)
+
+
+def build_feeds(editions):
+    """feed.xml (RSS 2.0) + feed.json (JSON Feed 1.1), latest 30 editions."""
+    recent = editions[:30]
+    last_build = format_datetime(edition_dt(editions[0]["date"])) if editions else ""
+    items_xml = []
+    items_json = []
+    for e in recent:
+        link = f"{SITE}/editions/{e['date']}.html"
+        title = f"{e['date']} · {len(e['works'])} 个作品 / {len(e['works'])} works"
+        content = edition_content_html(e)
+        cdata = content.replace("]]>", "]]]]><![CDATA[>")
+        items_xml.append(f"""    <item>
+      <title>{esc(title)}</title>
+      <link>{esc(link)}</link>
+      <guid isPermaLink="true">{esc(link)}</guid>
+      <pubDate>{format_datetime(edition_dt(e['date']))}</pubDate>
+      <description><![CDATA[{cdata}]]></description>
+    </item>""")
+        item = {
+            "id": link,
+            "url": link,
+            "title": title,
+            "content_html": content,
+            "date_published": edition_dt(e["date"]).isoformat(),
+            "tags": sorted({c for w in e["works"] for c in w.get("categories", [])}),
+        }
+        first_img = next((work_img_url(w) for w in e["works"] if work_img_url(w)), None)
+        if first_img:
+            item["image"] = first_img
+        items_json.append(item)
+    rss = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>设计拾集 · Design Picks</title>
+    <link>{SITE}/</link>
+    <atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>{esc(DESC_ZH)} {esc(DESC_EN)}</description>
+    <language>zh-CN</language>
+    <lastBuildDate>{last_build}</lastBuildDate>
+{chr(10).join(items_xml)}
+  </channel>
+</rss>
+"""
+    (ROOT / "feed.xml").write_text(rss, encoding="utf-8")
+    feed = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": "设计拾集 · Design Picks",
+        "home_page_url": f"{SITE}/",
+        "feed_url": f"{SITE}/feed.json",
+        "description": f"{DESC_ZH} {DESC_EN}",
+        "language": "zh-CN",
+        "items": items_json,
+    }
+    (ROOT / "feed.json").write_text(
+        json.dumps(feed, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def build_llms(editions):
+    """llms.txt (+ llm.txt copy): machine-readable site index for LLMs."""
+    total_works = sum(len(e["works"]) for e in editions)
+    lines = [
+        "# 设计拾集 · Design Picks",
+        "",
+        f"> {DESC_ZH}",
+        f"> {DESC_EN}",
+        "",
+        f"Daily curated design digest from Dribbble, {len(editions)} editions, "
+        f"{total_works} works, {editions[-1]['date']} — {editions[0]['date']}. "
+        "Each work has a Chinese note (comment) and an English note (comment_en) "
+        "on why it is worth studying. Images are self-hosted; originals belong "
+        "to their creators and are linked from every card.",
+        "",
+        "## Feeds and indexes",
+        "",
+        f"- [RSS feed]({SITE}/feed.xml): latest 30 editions, full notes and images",
+        f"- [JSON Feed]({SITE}/feed.json): same content as JSON Feed 1.1",
+        f"- [Sitemap]({SITE}/sitemap.xml)",
+        f"- [Archive]({SITE}/archive.html): every edition expanded inline, filterable",
+        f"- [Home]({SITE}/): latest edition",
+        "",
+        "## Latest edition",
+        "",
+    ]
+    latest = editions[0]
+    lines.append(f"### {latest['date']} — {SITE}/editions/{latest['date']}.html")
+    lines.append("")
+    for w in latest["works"]:
+        lines.append(f"- [{w['title']}]({w['url']}) by {w['author']}: {w.get('comment_en') or w.get('comment') or ''}")
+    lines += ["", "## All editions", ""]
+    for e in editions:
+        titles = "; ".join(w["title"] for w in e["works"])
+        lines.append(f"- [{e['date']}]({SITE}/editions/{e['date']}.html) "
+                     f"({len(e['works'])} works): {titles}")
+    text = "\n".join(lines) + "\n"
+    (ROOT / "llms.txt").write_text(text, encoding="utf-8")
+    (ROOT / "llm.txt").write_text(text, encoding="utf-8")
+
+
+def build_sitemap(editions):
+    latest = editions[0]["date"] if editions else ""
+    urls = [
+        (f"{SITE}/", latest, "daily", "1.0"),
+        (f"{SITE}/archive.html", latest, "daily", "0.8"),
+    ]
+    urls += [(f"{SITE}/editions/{e['date']}.html", e["date"], "monthly", "0.6")
+             for e in editions]
+    body = "\n".join(
+        f"  <url>\n    <loc>{esc(loc)}</loc>\n    <lastmod>{lastmod}</lastmod>\n"
+        f"    <changefreq>{freq}</changefreq>\n    <priority>{prio}</priority>\n  </url>"
+        for loc, lastmod, freq, prio in urls)
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+           f"{body}\n</urlset>\n")
+    (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
 
 
 def main():
@@ -276,7 +428,11 @@ def main():
         (outdir / f"{e['date']}.html").write_text(
             page(e["date"], e["date"], DESC_ZH, DESC_EN, body, depth=1, active=""),
             encoding="utf-8")
-    print(f"built: {len(editions)} editions, {total_works} works, latest {last_date}")
+    build_feeds(editions)
+    build_llms(editions)
+    build_sitemap(editions)
+    print(f"built: {len(editions)} editions, {total_works} works, latest {last_date}; "
+          "feed.xml, feed.json, llms.txt, llm.txt, sitemap.xml")
 
 
 if __name__ == "__main__":
