@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "works": [
+    {
+      "title": "Avela — AI Healthcare SaaS Website Design",
+      "author": "Permadi Satria Dewanto for Plainthing Studio",
+      "url": "https://dribbble.com/shots/27977888-Avela-AI-Healthcare-SaaS-Website-Design",
+      "image": "assets/shots/2026-12-14/27977888.jpg",
+      "categories": [
+        "AI",
+        "SaaS"
+      ],
+      "comment": "医疗 AI SaaS 官网 Avela：象牙白与黄绿的长页拼贴，首屏 Care Beyond Complexity 旁是护士照片，下方一排客户 logo；右侧 Different Ways to Care: One Connected Platform 用深绿椭圆把 Connect、Manage、Coordinate、Deliver 四个节点收成一个图——信任靠人物与客户墙，平台逻辑靠一张流程图讲清，比堆功能卡更省字。",
+      "comment_en": "Avela's healthcare-AI site is a long ivory-and-chartreuse collage: Care Beyond Complexity beside a nurse's photo, a row of client logos underneath, and on the right a deep-green ellipse folding Connect, Manage, Coordinate and Deliver into one diagram under Different Ways to Care: One Connected Platform. Trust comes from faces and logos; the platform logic gets one picture instead of a wall of feature cards."
+    },
+    {
+      "title": "Recallo — AI Networking Dashboard | Personal CRM SaaS Platform",
+      "author": "Imran Hossen",
+      "url": "https://dribbble.com/shots/27974926-Recallo-AI-Networking-Dashboard",
+      "image": "assets/shots/2026-12-14/27974926.jpg",
+      "categories": [
+        "AI",
+        "dashboard",
+        "SaaS"
+      ],
+      "comment": "个人 CRM Recallo：浅灰底白色大圆角面板，Good morning, Nadia Sina 下排着 89、橙色 04、紫色 342 三个指标，中间一张真人交谈照片压住界面，底部横向时间线串日程、红标待跟进——把关系维护做成晨间简报的语气，AI 提醒只用颜色分优先级；照片占幅偏大，真实使用时联系人列表会被挤。",
+      "comment_en": "Recallo, a personal CRM, reads like a morning briefing: Good morning, Nadia Sina over 89, an orange 04 and a purple 342, a big photo of two people talking in the middle, and a horizontal timeline along the bottom with red follow-up flags. AI nudges are ranked by color alone — though that photo would squeeze the contact list in real daily use."
+    },
+    {
+      "title": "Sailing Navigation Mobile App UI – TidePilot",
+      "author": "Phenomenon Product for Phenomenon Studio",
+      "url": "https://dribbble.com/shots/27977402-Sailing-App-Crew-View",
+      "image": "assets/shots/2026-12-14/27977402.jpg",
+      "categories": [
+        "移动App"
+      ],
+      "comment": "航海导航 App TidePilot 三屏浮在浅蓝底上：海图里一条航线贯穿，0.4 nm、21:35、13h 05m 等大数字压在地图上，To Visste 与 Most efficient to Visste 把目的地和最优航线写成卡片标题——户外强光下先给距离与到达时间、细节退到小字，这个层级对任何导航/户外产品都成立。",
+      "comment_en": "TidePilot floats three phones on pale blue, one route line running through the chart: 0.4 nm, 21:35 and 13h 05m set large over the map, with To Visste and Most efficient to Visste as card titles. Distance and arrival time first, detail in small type — the right hierarchy for anything read outdoors in bright light."
+    },
+    {
+      "title": "Hubstaff — Time Tracking Platform Homepage Redesign Concept",
+      "author": "Shakuro",
+      "url": "https://dribbble.com/shots/27975229-Hubstaff-Time-Tracking-for-Remote-Teams",
+      "image": "assets/shots/2026-12-14/27975229.jpg",
+      "categories": [
+        "SaaS"
+      ],
+      "comment": "Hubstaff 首页改版概念：Everything your team needs to work smarter 左置，右侧人物与柱状图、工时卡拼成一团浅蓝漂浮元素，下方 Time tracking & productivity metrics trusted by 140,000+ global users 加 ahrefs、CENTURY 21 等 logo 墙——数字与客户墙是真家伙，但右侧拼贴偏装饰，产品界面本身反而看不清。",
+      "comment_en": "A Hubstaff homepage concept: Everything your team needs to work smarter on the left, people, bar charts and time cards floating in pale blue on the right, then Time tracking & productivity metrics trusted by 140,000+ global users over an ahrefs and CENTURY 21 logo wall. The numbers and logos do the persuading; the collage is decorative enough that the actual product gets lost."
+    },
+    {
+      "title": "Sweater — On-Demand Car Care | UX/UI Design",
+      "author": "Ahmed Hendawi",
+      "url": "https://dribbble.com/shots/27975550-Sweater-Weather-Smart-Closet-Assistant",
+      "image": "assets/shots/2026-12-14/27975550.jpg",
+      "categories": [
+        "电商",
+        "移动App"
+      ],
+      "comment": "上门汽车护理 Sweater：技师擦车的大照片上斜压一台手机，橙色套餐卡与价格在屏内，左下 Stay parked. 一句把卖点说完，右侧 Sweater customer app 字标加蓝紫光环图形收尾——服务电商不讲流程、先讲不用出门，价格锚点放在手机屏里而不是文案里，这个顺序值得借。",
+      "comment_en": "Sweater, on-demand car care, leads with a photo of a technician at work and a tilted phone showing orange package cards and prices, anchored by two words: Stay parked. The benefit lands before any process, and the price anchor lives inside the phone screen rather than the copy — a good order for service commerce."
+    },
+    {
+      "title": "Live Email Delivery Dashboard",
+      "author": "Anatoliy Demyanchuk for Demyanchuk Art Team",
+      "url": "https://dribbble.com/shots/27975738-Live-Email-Delivery-Dashboard",
+      "image": "assets/shots/2026-12-14/27975738.jpg",
+      "categories": [
+        "dashboard",
+        "SaaS"
+      ],
+      "comment": "邮件投递 dashboard 走纯黑开发者风：顶部 All 14,324、Delivered 7,793、Opened 5,678、Bounced 96 一排状态计数，左栏 Emails、Broadcasts、API keys、Webhooks，中央邮件流里 login code、receipt、Welcome to Acme 等条目带状态，右栏是 Hard bounce 的事件链——示例数据写得像真的，开发者工具的可信度就来自这种细节密度。",
+      "comment_en": "A pure-black, developer-style email delivery dashboard: All 14,324, Delivered 7,793, Opened 5,678 and Bounced 96 across the top, Emails, Broadcasts, API keys and Webhooks down the left, a live stream of login codes, receipts and a Welcome to Acme in the middle, and a Hard bounce event chain on the right. Sample data this specific is what makes dev tools feel real."
+    },
+    {
+      "title": "Ordin - Futuristic AI Data Analytics Trust Page Website Design",
+      "author": "LAIN UI/UX for LAIN",
+      "url": "https://dribbble.com/shots/27975375-Ordin-Futuristic-AI-Data-Analytics-Trust-Page-Website-Design",
+      "image": "assets/shots/2026-12-14/27975375.jpg",
+      "categories": [
+        "AI",
+        "SaaS"
+      ],
+      "comment": "AI 数据分析 Ordin 的信任页反着做：近白底大留白，One question per section. 开头，下面 Can I trust the method?、What will it say, and not say?、What data does it read? 一列问题逐条作答，左侧一排小缩略图——不吹能力、把客户的疑虑写成目录，AI 产品卖信任时这种坦承比参数表管用。",
+      "comment_en": "Ordin's trust page for AI analytics does the opposite of hype: near-white, mostly empty, opening with One question per section. and then answering Can I trust the method?, What will it say, and not say? and What data does it read? in a single column. Turning the customer's doubts into the table of contents beats any spec sheet when the product is trust."
+    },
+    {
+      "title": "Platform for a Neuro Analysis ✦ Vixils",
+      "author": "Halo UI/UX for HALO LAB",
+      "url": "https://dribbble.com/shots/27976268-Platform-for-a-Neuro-Analysis-Vixils",
+      "image": "assets/shots/2026-12-14/27976268.jpg",
+      "categories": [
+        "dashboard",
+        "AI"
+      ],
+      "comment": "神经分析平台 Vixils：粉灰薰衣草底配陶土橙，Program overview 旁一圈点阵弧线围着大数字 67，下方 Evidence Inbox 表格、右侧 Activity 列表与 Weekly evidence brief 卡——临床数据用低饱和圆角弱化冰冷感，证据收件箱这个命名把分析结果做成待处理事项，工作流感很强。",
+      "comment_en": "Vixils, a neuro-analysis platform in dusty pink, lavender and terracotta: a dotted arc circling a big 67 beside Program overview, an Evidence Inbox table below, Activity and a Weekly evidence brief card on the right. Low-saturation rounded cards take the clinical chill off, and calling results an inbox turns analysis into work to be processed."
+    }
+  ]
+}
