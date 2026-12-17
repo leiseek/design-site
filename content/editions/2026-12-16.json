@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-16",
+  "works": [
+    {
+      "title": "SLÉ - Transportation Mobile App",
+      "author": "Ronald Olsen for Awsmd",
+      "url": "https://dribbble.com/shots/27984982-SL-Transportation-Mobile-App",
+      "image": "assets/shots/2026-12-16/27984982.jpg",
+      "categories": [
+        "移动App"
+      ],
+      "comment": "通勤评分不做仪表盘，做成整屏横向色带：荧光黄绿到浅绿分出 EXCELLENT / GREAT / GOOD / OKAY，RODRIGO 855、ME 757、SOPHIA 479、JASON 225 各占一带，自己那行 757 放得最大——排名不用读表，颜色深浅就是名次，右侧大标题 Intentional moves towards cleaner air 把环保叙事和分数直接绑在一起。",
+      "comment_en": "The commute score skips the gauge and becomes full-width color bands: neon yellow-green fading to pale green for EXCELLENT, GREAT, GOOD and OKAY, with RODRIGO 855, ME 757, SOPHIA 479 and JASON 225 each in their own band and your 757 set largest. No table to read — the shade is the rank, and the headline about cleaner air ties the eco story straight to the score."
+    },
+    {
+      "title": "Shipment Tracking SaaS Landing Page & Client Portal",
+      "author": "One Week Wonders",
+      "url": "https://dribbble.com/shots/27984901-Shipment-Tracking-SaaS-Landing-Page-Client-Portal",
+      "image": "assets/shots/2026-12-16/27984901.jpg",
+      "categories": [
+        "SaaS",
+        "dashboard"
+      ],
+      "comment": "深棕黑底上橙红渐变的笔记本落地页，大标题 Track every shipment. See what's next. 下方直接压一张白色 Shipping Overview 面板：Delivery Breakdown 曲线、7.2K Package、170.2K km、Going to Countries 的橙色条、Load and planning 并排——hero 不讲功能清单，把客户门户的真实密度摆出来当卖点。",
+      "comment_en": "An orange-red laptop landing page on deep brown-black, headline 'Track every shipment. See what's next.', with a white Shipping Overview panel pressed right underneath: Delivery Breakdown curve, 7.2K Package, 170.2K km, orange Going to Countries bars and Load and planning side by side. The hero skips the feature list and sells the client portal's real density instead."
+    },
+    {
+      "title": "AI Data Engineering Web App Design – DataPilot",
+      "author": "Phenomenon Product for Phenomenon Studio",
+      "url": "https://dribbble.com/shots/27984494-AI-Data-Engineering-Web-App-Design-DataPilot",
+      "image": "assets/shots/2026-12-16/27984494.jpg",
+      "categories": [
+        "AI",
+        "SaaS"
+      ],
+      "comment": "浅色数据工程后台把健康度拆到行级：顶部 12、8、96.4%、18.2M、3 一排指标，下方 Datasets 表里 customer_profiles、orders、support_tickets 每行带橙绿质量条和 Needs attention / Anomaly detected / AI-ready 状态，右侧还叠一台 Integrations 手机屏——异常不用点进去找，表格行本身就是告警面。",
+      "comment_en": "A light data-engineering console that breaks health down to the row: 12, 8, 96.4%, 18.2M and 3 across the top, then a Datasets table where customer_profiles, orders and support_tickets each carry an orange-green quality bar and a Needs attention, Anomaly detected or AI-ready status, with an Integrations phone layered on the right. You never click in to find the problem — the table row is the alert surface."
+    },
+    {
+      "title": "Dashboard for Jewelry E-Commerce — Lumière",
+      "author": "Vlad Bahatskyi for VALMAX",
+      "url": "https://dribbble.com/shots/27983904-Dashboard-for-Jewelry-E-Commerce-Lumi-re",
+      "image": "assets/shots/2026-12-16/27983904.jpg",
+      "categories": [
+        "dashboard",
+        "电商"
+      ],
+      "comment": "蓝渐变上白色模块网格配衬线字，珠宝电商后台做得像画册：左侧 2 MM 钻戒大图占一格，右侧 LUMIÈRE BAND €340.00、GOLD BANGLES €556.50 的选购表，下方 WHY THEY BUY 饼图（32% 那块最醒目）和 ASSCHER PENDANT 12 MM / 5 CT 并置——商品图、订单和购买动机分析同屏，运营看数时不脱离货品本身。",
+      "comment_en": "White modular grid and serif type over a blue gradient — a jewelry e-commerce dashboard styled like a lookbook: a large 2 MM diamond ring filling the left cell, a selection table with LUMIÈRE BAND at €340.00 and GOLD BANGLES at €556.50 on the right, and a WHY THEY BUY pie with its 32% slice beside an ASSCHER PENDANT at 12 MM / 5 CT below. Product, order and buying motive share one screen, so the numbers never drift away from the goods."
+    },
+    {
+      "title": "Cointivo - xStocks trading",
+      "author": "Vladimir Rakshâ",
+      "url": "https://dribbble.com/shots/27983765-Cointivo-xStocks-trading",
+      "image": "assets/shots/2026-12-16/27983765.jpg",
+      "categories": [
+        "dashboard",
+        "SaaS"
+      ],
+      "comment": "黑底全屏交易终端密度拉满：左栏 TSLAX、NVDAX、METAX、COIN、GOOGLX 等代币化股票列表带涨跌，中央红绿 K 线配成交量柱，右栏 Order book 逐档报价 173.27 一带红绿分层，底部 Limit / Market 与数量输入——股票和加密共用一套终端语言，靠栏位分工而不是颜色分区维持可读。",
+      "comment_en": "A black full-screen trading terminal at maximum density: tokenized stocks down the left — TSLAX, NVDAX, METAX, COIN, GOOGLX with their moves — red-green candles and volume bars in the center, an Order book ladder around 173.27 layered red over green on the right, Limit / Market and quantity entry along the bottom. Stocks and crypto share one terminal language, kept readable by column roles rather than color zones."
+    },
+    {
+      "title": "Whirp – Jump Rope Coach App UI/UX Design",
+      "author": "Jack R. for RonDesignLab ⭐️",
+      "url": "https://dribbble.com/shots/27982430-Whirp-Jump-Rope-Coach-App-UI-UX-Design",
+      "image": "assets/shots/2026-12-16/27982430.jpg",
+      "categories": [
+        "移动App"
+      ],
+      "comment": "荧光黄绿毛绒质感铺满手机屏，黑手套握机、粉色跳绳柄斜切画面，红色训练卡和白色教练卡浮在绒面上——运动 App 不用深色科技风，用材质和撞色先把活力感打满，界面元素反而克制，借鉴点是把品牌色做成可触摸的质感而不是平色块。",
+      "comment_en": "Neon yellow-green fur fills the phone screen, black-gloved hands gripping it while a pink rope handle cuts diagonally across, a red training card and a white coach card floating on the pile. Instead of dark tech styling, the fitness app leads with texture and clashing color for energy and keeps the UI restrained — the takeaway is making the brand color feel tactile rather than a flat swatch."
+    },
+    {
+      "title": "Knowly - AI Knowledge Hub & Company Wiki Dashboard",
+      "author": "Ofnav",
+      "url": "https://dribbble.com/shots/27981618-Knowly-AI-Knowledge-Hub-Company-Wiki-Dashboard",
+      "image": "assets/shots/2026-12-16/27981618.jpg",
+      "categories": [
+        "AI",
+        "dashboard"
+      ],
+      "comment": "橙色背景衬白色知识库后台，Good morning, Denial! 下方 Your activity 紫色柱状图里周四那根 100% 特意染成橙色，右侧 Questions by topic 环形图分 People & HR 40%、Legal 30%、Finance 20%，左栏 Annual Leave Policy、Employee Benefits 文档树——AI 问答的用量和主题分布做成首页主角，知识库不再只是文档列表。",
+      "comment_en": "A white knowledge-base dashboard on orange: under 'Good morning, Denial!', the Your activity purple bar chart singles out Thursday's 100% bar in orange, Questions by topic splits People & HR 40%, Legal 30% and Finance 20% in a donut on the right, and a document tree of Annual Leave Policy and Employee Benefits runs down the left. AI question volume and topic mix headline the home screen, so the wiki is no longer just a document list."
+    },
+    {
+      "title": "Ovio — Skin Care Product & Website Design",
+      "author": "Permadi Satria Dewanto for Plainthing Studio",
+      "url": "https://dribbble.com/shots/27981460-Ovio-Skin-Care-Product-Website-Design",
+      "image": "assets/shots/2026-12-16/27981460.jpg",
+      "categories": [
+        "电商"
+      ],
+      "comment": "奶油米白底多屏拼贴：左侧三位模特特写压大标题 Feel Good. Glow Beyond.，下方 Better Living Begins Within 配橙色精华滴落，右侧蓝天小屏 A Better Way to Nourish Your Skin 用侧脸剪影框住产品——护肤站不堆产品卡，用人像、留白和一滴橙色把功效叙事做成情绪画面。",
+      "comment_en": "A multi-screen collage on cream: three models in close-up under 'Feel Good. Glow Beyond.' on the left, 'Better Living Begins Within' with an orange serum drop below, and a blue-sky panel on the right where a profile silhouette frames the product under 'A Better Way to Nourish Your Skin'. No stack of product cards — portrait, whitespace and one drop of orange turn the efficacy story into a mood."
+    }
+  ]
+}
