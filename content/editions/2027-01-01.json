@@ -1,0 +1,100 @@
+{
+ "date": "2027-01-01",
+ "works": [
+  {
+   "title": "Veri – Glucose Tracking App UI/UX Design",
+   "author": "Jack R. for RonDesignLab",
+   "url": "https://dribbble.com/shots/28029699-Veri-Glucose-Tracking-App-UI-UX-Design",
+   "image": "assets/shots/2027-01-01/28029699.jpg",
+   "categories": [
+    "移动App"
+   ],
+   "comment": "斜切特写里四张糖果色指标卡铺满屏幕：黄色卡 Variability 6.8% 配一排点阵，粉色卡 Time in range 100% 带一条红绿滑杆，绿色与橙色 Spikes 卡只露一角——血糖这种焦虑数据被做成大字号、高饱和的卡片墙，扫一眼就知道稳不稳，医疗 App 难得不冷冰冰。",
+   "comment_en": "Four candy-colored metric cards fill a tilted close-up: a yellow Variability 6.8% card with a dotted scale, a pink Time in range 100% card with a red-green slider, and green and orange Spikes cards cropped at the edges. Anxious glucose data becomes a wall of oversized, saturated cards you can read at a glance — a medical app that refuses to feel clinical."
+  },
+  {
+   "title": "Logistics App Design – Real-Time Delivery & Route Tracking UI",
+   "author": "Gm Shamim",
+   "url": "https://dribbble.com/shots/28030135-Logistics-App-Design-Real-Time-Delivery-Route-Tracking-UI",
+   "image": "assets/shots/2027-01-01/28030135.jpg",
+   "categories": [
+    "移动App",
+    "dashboard"
+   ],
+   "comment": "三台手机走完司机的一天：左屏 Marlow is up first 配等距货车装载图、19 boxes 与 Battery 76%；中屏 Drive 导航黑卡写 300 m Quay Lane，底部 Slide when you arrive；右屏 Route 时间轴列 11:05 Marlow、11:50 Ashby 等站点——橙白等距小店贯穿三屏，物流这种苦活被做得像游戏关卡，下一站永远清楚。",
+   "comment_en": "Three phones walk through a driver's day: Marlow is up first beside an isometric loaded truck, 19 boxes and Battery 76% on the left; Drive navigation with a black 300 m Quay Lane card and Slide when you arrive in the middle; a Route timeline listing 11:05 Marlow, 11:50 Ashby and later stops on the right. Orange-and-white isometric storefronts tie the screens together, turning logistics into something like game levels where the next stop is always obvious."
+  },
+  {
+   "title": "AI SaaS Website Design | AI-Powered Presentation Builder",
+   "author": "UIX Maruf Hossen",
+   "url": "https://dribbble.com/shots/28029411-AI-SaaS-Website-Design-AI-Powered-Presentation-Builder",
+   "image": "assets/shots/2027-01-01/28029411.jpg",
+   "categories": [
+    "AI",
+    "SaaS"
+   ],
+   "comment": "深黑底 hero 只做一件事：Transform Concepts, Powerful Visual Stories Now 大标题下直接放输入框「A marketing plan for our...」，下方 AI Agent 一排快捷入口 RefreshDeck、Doc to Deck、Link to Deck、Video Summary——不讲功能列表，先让访客打一句话，紫色发送键是全页唯一行动点，AI 产品落地页的标准克制。",
+   "comment_en": "A near-black hero that does one thing: under the headline Transform Concepts, Powerful Visual Stories Now sits a live-looking prompt box, A marketing plan for our..., with AI Agent shortcuts below — RefreshDeck, Doc to Deck, Link to Deck, Video Summary. No feature list; the visitor types one sentence first, and the purple send button is the page's single point of action. Textbook restraint for an AI landing page."
+  },
+  {
+   "title": "AI Video Editor",
+   "author": "Syed Raju",
+   "url": "https://dribbble.com/shots/28026414-AI-Video-Editor",
+   "image": "assets/shots/2027-01-01/28026414.jpg",
+   "categories": [
+    "AI",
+    "SaaS"
+   ],
+   "comment": "一排手机屏被斜切成浅色与深色两半：左半 Voice library 里 Clone your voice 配波形、My projects 列表；右半深色 Templates、Assign voices 把 Speaker A/B 的对话逐句配音，Voice preview 写 Your track is ready——同一产品双主题同框对照，AI 配音从克隆、选模板到成片的链路一图讲完。",
+   "comment_en": "A row of phone screens split diagonally into light and dark halves: on the light side, a Voice library with Clone your voice and its waveform plus a My projects list; on the dark side, Templates and Assign voices matching Speaker A and B line by line, ending at Voice preview — Your track is ready. Both themes of one product in a single frame, and the whole AI voiceover chain from cloning to finished track reads in one pass."
+  },
+  {
+   "title": "Integrations dropdown — Untitled UI",
+   "author": "Jordan Hughes",
+   "url": "https://dribbble.com/shots/28030155-Integrations-Page-UI-Design-for-SaaS-Platform",
+   "image": "assets/shots/2027-01-01/28030155.jpg",
+   "categories": [
+    "SaaS",
+    "dashboard"
+   ],
+   "comment": "倾斜的浏览器窗口里 Integrations 下拉菜单展开成四列应用墙：Arc、Bolt、Notion、Warp、Raycast、Figma、Linear、GitHub 等图标加域名整齐排布，NEW 小标点缀其间；下方虚化的 Basic $99 与 Advanced $199 定价卡只做背景——组件库把「生态」做成卖点本身，菜单即广告。",
+   "comment_en": "Inside a tilted browser window, the Integrations dropdown opens into a four-column wall of apps — Arc, Bolt, Notion, Warp, Raycast, Figma, Linear, GitHub and more, each icon paired with its domain and dotted with NEW tags — while blurred Basic $99 and Advanced $199 pricing cards sit underneath as backdrop. A component library selling its ecosystem through the menu itself: the dropdown is the ad."
+  },
+  {
+   "title": "SaaS Dashboard - Web Admin Panel",
+   "author": "Ronas IT | UI/UX Team",
+   "url": "https://dribbble.com/shots/27997920-SaaS-Dashboard-Web-Admin-Panel",
+   "image": "assets/shots/2027-01-01/27997920.jpg",
+   "categories": [
+    "SaaS",
+    "dashboard"
+   ],
+   "comment": "淡紫底上平板里的 Relay 消息后台：Reply rate 18.6%、Avg. first response 4m 12s、Resolved conversations 1,284 三卡压顶，中间黑卡 24,860 messages 柱状图只把第 7 天一根柱染成荧光绿，右下紫色热力格标 SAT 10 AM 回复率最高——黑、绿、紫三色分工明确，数据再多眼睛也有落点。",
+   "comment_en": "On a lilac backdrop, a tablet shows Relay's messaging console: Reply rate 18.6%, Avg. first response 4m 12s and Resolved conversations 1,284 across the top, a black 24,860 messages bar chart in the middle with only day 7 lit neon green, and a purple heatmap at lower right flagging SAT 10 AM as the best reply slot. Black, green and purple each have one job, so even dense data gives the eye somewhere to land."
+  },
+  {
+   "title": "Workforce Planning — Light HR Dashboard UI",
+   "author": "Outcrowd",
+   "url": "https://dribbble.com/shots/28004872-Workforce-Management-SaaS-Design-UI-UX",
+   "image": "assets/shots/2027-01-01/28004872.jpg",
+   "categories": [
+    "dashboard",
+    "SaaS"
+   ],
+   "comment": "Planned Absences 甘特图占满上半屏：员工名单对日期轴，紫色 Paid Leave、绿色 Vacation、蓝色 Sick Leave 色条横跨周末斜纹格，今日蓝虚线一刀切下；下排 Future Events、Onboarding 任务进度与 Welcome, Emily 的 AI 输入框并列——HR 后台把排班、活动、入职和 AI 助手塞进一屏还不乱，靠的是色条语义先行。",
+   "comment_en": "A Planned Absences Gantt fills the top half: employee names against a date axis, purple Paid Leave, green Vacation and blue Sick Leave bars spanning hatched weekend columns, cut by a dashed blue today line. Below, Future Events, Onboarding task progress and a Welcome, Emily AI prompt sit side by side. Scheduling, events, onboarding and an AI assistant in one HR screen without clutter — because the color bars carry the meaning first."
+  },
+  {
+   "title": "AI Assistant Chatbot App Design",
+   "author": "Nixtio",
+   "url": "https://dribbble.com/shots/27951404-AI-Assistant-Chatbot-App-Design",
+   "image": "assets/shots/2027-01-01/27951404.jpg",
+   "categories": [
+    "AI",
+    "移动App"
+   ],
+   "comment": "双手持平板的广告式构图，左下大字 Ask Anything, Create Everything；屏幕里对话问 Can you help me visualize a 3D scene?，下方 Here's what I created: 叠放机器人与小船的生成图，右侧 Media Files、黑色 Share 按钮与 Today/Yesterday 历史列表——聊天、生图、文件、历史四件事同屏，触控笔入画把「创作」感拉满。",
+   "comment_en": "An ad-style shot of hands holding a tablet, Ask Anything, Create Everything set large at lower left. On screen, the chat asks Can you help me visualize a 3D scene? and answers Here's what I created: with overlapping generated images of a robot and a boat, while Media Files, a black Share button and Today/Yesterday history line the right rail. Chat, image generation, files and history share one screen, and the stylus in frame sells the creative angle."
+  }
+ ]
+}
